@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cầm Đồ Phúc An - Uy Tín, Lãi Suất Thấp, Giải Ngân Nhanh</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&display=swap"
+        rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            red: '#B91C1C',   /* Đỏ đậm thương hiệu */
+                            light: '#EF4444', /* Đỏ tươi */
+                            gold: '#F59E0B',  /* Vàng kim loại */
+                            dark: '#1F2937',  /* Đen xám */
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Be Vietnam Pro', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Hiệu ứng cuộn mượt */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Nút Zalo/Phone rung lắc thu hút sự chú ý */
+        @keyframes pulse-ring {
+            0% {
+                transform: scale(0.8);
+                box-shadow: 0 0 0 0 rgba(185, 28, 28, 0.7);
+            }
+
+            70% {
+                transform: scale(1);
+                box-shadow: 0 0 0 10px rgba(185, 28, 28, 0);
+            }
+
+            100% {
+                transform: scale(0.8);
+                box-shadow: 0 0 0 0 rgba(185, 28, 28, 0);
+            }
+        }
+
+        .cta-pulse {
+            animation: pulse-ring 2s infinite;
+        }
+    </style>
+</head>
+
+<body class="font-sans text-gray-700 bg-gray-50">
+
+    <header class="fixed w-full top-0 z-50 bg-white/95 backdrop-blur-sm shadow-md transition-all duration-300"
+        id="navbar">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#" class="flex items-center gap-2">
+                <span class="text-2xl font-bold text-brand-red tracking-tight">PHÚC AN</span>
+            </a>
+
+            <nav class="hidden md:flex gap-8 font-medium text-brand-dark">
+                <a href="#lich-su" class="hover:text-brand-red transition">Về chúng tôi</a>
+                <a href="#dich-vu" class="hover:text-brand-red transition">Dịch vụ</a>
+                <a href="#quy-trinh" class="hover:text-brand-red transition">Quy trình</a>
+                <a href="#feedback" class="hover:text-brand-red transition">Đánh giá</a>
+            </nav>
+
+            <a href="tel:0889.86.1818"
+                class="hidden md:flex items-center gap-2 bg-brand-red text-white px-5 py-2 rounded-full font-bold hover:bg-red-800 transition shadow-lg">
+                <i class="fa-solid fa-phone"></i> 0889.86.1818
+            </a>
+
+            <button class="md:hidden text-2xl text-brand-red" onclick="toggleMenu()">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-white border-t border-gray-100 p-4 flex flex-col gap-4 shadow-lg">
+            <a href="#lich-su" class="block py-2 hover:text-brand-red font-medium">Về chúng tôi</a>
+            <a href="#dich-vu" class="block py-2 hover:text-brand-red font-medium">Dịch vụ</a>
+            <a href="#quy-trinh" class="block py-2 hover:text-brand-red font-medium">Quy trình</a>
+            <a href="#feedback" class="block py-2 hover:text-brand-red font-medium">Đánh giá</a>
+            <a href="tel:0909123456" class="block bg-brand-red text-white text-center py-3 rounded-lg font-bold">
+                Gọi ngay: 0909.123.456
+            </a>
+        </div>
+    </header>
+
+    <section class="relative h-[600px] flex items-center justify-center mt-16">
+        <div class="absolute inset-0 z-0">
+            <img src="banner.jpg" alt="Tai chinh" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-r "></div>
+        </div>
+
+
+    </section>
+
+    <section id="lich-su" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="w-full md:w-1/2 relative">
+                    <div class="absolute -top-4 -left-4 w-24 h-24 bg-brand-gold/20 rounded-full z-0"></div>
+                    <img src="ac.jpg" alt="Cửa hàng Phúc An"
+                        class="relative z-10 rounded-xl shadow-2xl w-full object-cover h-[400px]">
+                    <div class="absolute -bottom-6 -right-6 bg-brand-red text-white p-6 rounded-lg shadow-xl z-20">
+                        <p class="text-4xl font-bold text-brand-gold">10+</p>
+                        <p class="font-medium">Năm Kinh Nghiệm</p>
+                    </div>
+                </div>
+
+                <div class="w-full md:w-1/2">
+                    <h2 class="text-brand-red font-bold text-lg uppercase mb-2">Về chúng tôi</h2>
+                    <h3 class="text-3xl md:text-4xl font-bold mb-6 text-brand-dark">Lịch sử hình thành Cầm Đồ Phúc An
+                    </h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Được thành lập từ năm 2013, **Tiệm cầm đồ Phúc An** khởi đầu là một cửa hàng nhỏ với phương châm
+                        "Trao niềm tin - Nhận giá trị". Trải qua hơn một thập kỷ phát triển, chúng tôi đã trở thành địa
+                        chỉ tin cậy cho hàng ngàn khách hàng khi gặp khó khăn về tài chính.
+                    </p>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Khác với định kiến về cầm đồ truyền thống, Phúc An xây dựng mô hình **Cầm đồ hiện đại**, minh
+                        bạch về lãi suất, quy trình chuyên nghiệp và đặc biệt chú trọng đến việc bảo quản tài sản của
+                        khách hàng.
+                    </p>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-shield-halved text-brand-red"></i>
+                            <span>Hệ thống kho bãi an toàn, phòng cháy chữa cháy đạt chuẩn.</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-hand-holding-dollar text-brand-red"></i>
+                            <span>Nguồn vốn dồi dào, giải ngân ngay lập tức.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dich-vu" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-brand-dark mb-4">Tài Sản Nhận Cầm Cố</h2>
+            <p class="text-gray-600 mb-12 max-w-2xl mx-auto">Chúng tôi nhận cầm đa dạng các loại tài sản có giá trị với
+                định giá sát thị trường nhất.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-md hover:shadow-xl transition group cursor-pointer border-b-4 border-transparent hover:border-brand-red">
+                    <div
+                        class="w-16 h-16 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-brand-red transition">
+                        <i class="fa-solid fa-motorcycle text-2xl text-brand-red group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Xe Máy / Moto</h3>
+                    <p class="text-gray-500 text-sm">Chấp nhận mọi dòng xe: Honda, Yamaha, Piaggio... kể cả xe không
+                        chính chủ (có giấy tờ hợp lệ).</p>
+                </div>
+
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-md hover:shadow-xl transition group cursor-pointer border-b-4 border-transparent hover:border-brand-red">
+                    <div
+                        class="w-16 h-16 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-brand-red transition">
+                        <i class="fa-solid fa-car text-2xl text-brand-red group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Ô tô / Xe hơi</h3>
+                    <p class="text-gray-500 text-sm">Cầm ô tô các đời, định giá cao đến 90%. Có hỗ trợ cầm xe đang trả
+                        góp ngân hàng.</p>
+                </div>
+
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-md hover:shadow-xl transition group cursor-pointer border-b-4 border-transparent hover:border-brand-red">
+                    <div
+                        class="w-16 h-16 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-brand-red transition">
+                        <i class="fa-solid fa-laptop text-2xl text-brand-red group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Laptop / Điện thoại</h3>
+                    <p class="text-gray-500 text-sm">Macbook, iPhone, Samsung, Tablet... Niêm phong tài sản trước mặt
+                        khách hàng.</p>
+                </div>
+
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-md hover:shadow-xl transition group cursor-pointer border-b-4 border-transparent hover:border-brand-red">
+                    <div
+                        class="w-16 h-16 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-brand-red transition">
+                        <i class="fa-regular fa-gem text-2xl text-brand-red group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Trang sức / Vàng</h3>
+                    <p class="text-gray-500 text-sm">Định giá theo giá vàng thị trường tại thời điểm giao dịch. Bảo quản
+                        két sắt an toàn.</p>
+                </div>
+
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-md hover:shadow-xl transition group cursor-pointer border-b-4 border-transparent hover:border-brand-red">
+                    <div
+                        class="w-16 h-16 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-brand-red transition">
+                        <i
+                            class="fa-solid fa-file-contract text-2xl text-brand-red group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Giấy tờ có giá</h3>
+                    <p class="text-gray-500 text-sm">Sổ đỏ, sổ hồng, giấy tờ xe (Cavet) chính chủ. Thủ tục nhanh gọn.
+                    </p>
+                </div>
+
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-md hover:shadow-xl transition group cursor-pointer border-b-4 border-transparent hover:border-brand-red">
+                    <div
+                        class="w-16 h-16 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-brand-red transition">
+                        <i class="fa-solid fa-sim-card text-2xl text-brand-red group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Sim Số Đẹp</h3>
+                    <p class="text-gray-500 text-sm">Cầm sim số đẹp các mạng Viettel, Vina, Mobi. Vẫn sử dụng sim bình
+                        thường.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="quy-trinh" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-brand-dark">Quy Trình Cầm Đồ Đơn Giản</h2>
+                <p class="text-gray-600 mt-2">Chỉ mất 15 phút từ khi thẩm định đến khi nhận tiền</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 relative">
+                <div
+                    class="relative p-6 border border-gray-200 rounded-xl text-center hover:shadow-lg transition bg-white z-10">
+                    <div
+                        class="w-12 h-12 bg-brand-red text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">
+                        1</div>
+                    <h4 class="font-bold text-lg mb-2">Liên hệ & Tư vấn</h4>
+                    <p class="text-sm text-gray-500">Gửi hình ảnh tài sản qua Zalo hoặc đến trực tiếp cửa hàng.</p>
+                </div>
+
+                <div
+                    class="relative p-6 border border-gray-200 rounded-xl text-center hover:shadow-lg transition bg-white z-10">
+                    <div
+                        class="w-12 h-12 bg-brand-red text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">
+                        2</div>
+                    <h4 class="font-bold text-lg mb-2">Thẩm định Tài sản</h4>
+                    <p class="text-sm text-gray-500">Chuyên gia đánh giá tình trạng và định giá sát thị trường.</p>
+                </div>
+
+                <div
+                    class="relative p-6 border border-gray-200 rounded-xl text-center hover:shadow-lg transition bg-white z-10">
+                    <div
+                        class="w-12 h-12 bg-brand-red text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">
+                        3</div>
+                    <h4 class="font-bold text-lg mb-2">Ký Hợp đồng</h4>
+                    <p class="text-sm text-gray-500">Minh bạch lãi suất, niêm phong tài sản trước mặt khách.</p>
+                </div>
+
+                <div
+                    class="relative p-6 border-2 border-brand-gold rounded-xl text-center hover:shadow-lg transition bg-yellow-50 z-10">
+                    <div
+                        class="w-12 h-12 bg-brand-gold text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">
+                        4</div>
+                    <h4 class="font-bold text-lg mb-2 text-brand-red">Nhận Tiền</h4>
+                    <p class="text-sm text-gray-500">Nhận tiền mặt hoặc chuyển khoản ngay lập tức.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-brand-dark text-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-10 max-w-5xl mx-auto">
+                <div class="w-48 h-48 md:w-64 md:h-64 flex-shrink-0">
+                    <img src="logo.jpg" alt="Mr Phuc CEO"
+                        class="w-full h-full object-cover rounded-full border-4 border-brand-gold shadow-2xl">
+                </div>
+                <div class="text-center md:text-left">
+                    <i class="fa-solid fa-quote-left text-4xl text-brand-gold mb-4 opacity-50"></i>
+                    <h3 class="text-2xl md:text-3xl font-bold mb-2">Ông Nguyễn Văn Phúc</h3>
+                    <p class="text-brand-gold font-medium mb-4">Người Sáng Lập - CEO Cầm Đồ Phúc An</p>
+                    <blockquote class="text-gray-300 text-lg italic leading-relaxed">
+                        "Tại Phúc An, chúng tôi không chỉ cung cấp dịch vụ tài chính, chúng tôi cung cấp sự yên tâm. Mỗi
+                        tài sản khách hàng gửi gắm là một niềm tin, và trách nhiệm của chúng tôi là giữ trọn niềm tin đó
+                        cho đến ngày khách hàng quay lại."
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="feedback" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-brand-dark">Khách Hàng Thân Thiết</h2>
+            <p class="text-gray-600 text-center mb-12 max-w-2xl mx-auto">
+                Sự hài lòng của khách hàng là tài sản lớn nhất của Phúc An.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <div
+                    class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-2xl transition-all duration-300 group border border-gray-100">
+                    <div style="height: 400px;" class="relative h-56 overflow-hidden">
+                        <img  src="tuong.jpg" alt="Khách hàng Minh Hoàng"
+                            class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-110">
+
+                        <div
+                            class="absolute top-4 right-4 bg-brand-gold text-white px-3 py-1 rounded-full text-sm font-bold shadow-md flex items-center gap-1 backdrop-blur-md bg-opacity-90">
+                            <i class="fa-solid fa-crown"></i> Khách VIP
+                        </div>
+
+                        <div class="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/60 to-transparent">
+                        </div>
+                        <div class="absolute bottom-3 left-4 text-white">
+                            <h5 class="font-bold text-lg">Anh Mạnh Tường</h5>
+                            <p class="text-xs opacity-90">Kinh doanh Bất Động Sản</p>
+                        </div>
+                    </div>
+
+                    <div class="p-6 relative">
+                        <div class="flex text-brand-gold mb-3 text-sm">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+
+                        <div class="relative">
+                            <i class="fa-solid fa-quote-left text-gray-200 text-4xl absolute -top-2 -left-2 z-0"></i>
+                            <p class="text-gray-600 text-sm leading-relaxed relative z-10 italic">
+                                "Tôi hay cầm ô tô ngắn hạn để xoay vòng vốn làm ăn. Phúc An định giá rất sát thị trường,
+                                giải ngân nhanh gọn trong 15 phút. Rất chuyên nghiệp!"
+                            </p>
+                        </div>
+
+                        <div
+                            class="mt-4 pt-4 border-t border-gray-100 flex items-center justify-between text-xs text-gray-500">
+                            <span>Dịch vụ: <strong class="text-brand-red">Cầm Ô tô</strong></span>
+                            <span>2 ngày trước</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-2xl transition-all duration-300 group border border-gray-100">
+                    <div  style="height: 400px;"  class="relative h-56 overflow-hidden">
+                        <img src="tuóng.jpg" alt="Khách hàng Chị Thuỷ"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+
+                        <div
+                            class="absolute top-4 right-4 bg-gray-100 text-gray-800 px-3 py-1 rounded-full text-sm font-bold shadow-md flex items-center gap-1 bg-opacity-90">
+                            <i class="fa-solid fa-circle-check text-blue-500"></i> Tin cậy
+                        </div>
+
+                        <div class="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/60 to-transparent">
+                        </div>
+                        <div class="absolute bottom-3 left-4 text-white">
+                            <h5 class="font-bold text-lg">Đình Hoàng</h5>
+                            <p class="text-xs opacity-90">Nhân viên văn phòng</p>
+                        </div>
+                    </div>
+
+                    <div class="p-6 relative">
+                        <div class="flex text-brand-gold mb-3 text-sm">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+
+                        <div class="relative">
+                            <i class="fa-solid fa-quote-left text-gray-200 text-4xl absolute -top-2 -left-2 z-0"></i>
+                            <p class="text-gray-600 text-sm leading-relaxed relative z-10 italic">
+                                "Ban đầu hơi lo vì sợ lãi cao, nhưng nhân viên tư vấn rất kỹ. Tài sản được niêm phong
+                                trước mặt mình nên rất yên tâm. Sẽ giới thiệu bạn bè."
+                            </p>
+                        </div>
+
+                        <div
+                            class="mt-4 pt-4 border-t border-gray-100 flex items-center justify-between text-xs text-gray-500">
+                            <span>Dịch vụ: <strong class="text-brand-red">Cầm Laptop</strong></span>
+                            <span>1 tuần trước</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-2xl transition-all duration-300 group border border-gray-100">
+                    <div  style="height: 400px;"  class="relative h-56 overflow-hidden">
+                        <img src="phong.jpg" alt="Khách hàng Anh Tuấn"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+
+                        <div
+                            class="absolute top-4 right-4 bg-brand-gold text-white px-3 py-1 rounded-full text-sm font-bold shadow-md flex items-center gap-1 backdrop-blur-md bg-opacity-90">
+                            <i class="fa-solid fa-crown"></i> Khách VIP
+                        </div>
+
+                        <div class="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/60 to-transparent">
+                        </div>
+                        <div class="absolute bottom-3 left-4 text-white">
+                            <h5 class="font-bold text-lg">Chú Ba Tuấn</h5>
+                            <p class="text-xs opacity-90">Tiểu thương chợ Lớn</p>
+                        </div>
+                    </div>
+
+                    <div class="p-6 relative">
+                        <div class="flex text-brand-gold mb-3 text-sm">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+
+                        <div class="relative">
+                            <i class="fa-solid fa-quote-left text-gray-200 text-4xl absolute -top-2 -left-2 z-0"></i>
+                            <p class="text-gray-600 text-sm leading-relaxed relative z-10 italic">
+                                "Chú cầm ở đây 3 năm rồi. Uy tín, sòng phẳng. Lễ tết có quà tri ân khách hàng đàng
+                                hoàng. Chú rất quý cách làm việc của cậu Phúc chủ tiệm."
+                            </p>
+                        </div>
+
+                        <div
+                            class="mt-4 pt-4 border-t border-gray-100 flex items-center justify-between text-xs text-gray-500">
+                            <span>Dịch vụ: <strong class="text-brand-red">Cầm Xe Máy</strong></span>
+                            <span>Hôm qua</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white pt-16 pb-8 border-t-4 border-brand-red">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+
+                <div>
+                    <div class="flex items-center gap-2 mb-6">
+                        <div
+                            class="w-10 h-10 bg-brand-red rounded-full flex items-center justify-center text-brand-gold text-sm font-bold border-2 border-brand-gold">
+                            PA</div>
+                        <span class="text-2xl font-bold text-white tracking-tight">PHÚC AN</span>
+                    </div>
+                    <p class="text-gray-400 mb-6 text-sm leading-relaxed">
+                        Dịch vụ cầm đồ uy tín hàng đầu. Giải quyết khó khăn tài chính của bạn trong tích tắc với sự tận
+                        tâm và bảo mật tuyệt đối.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand-red hover:text-white transition duration-300"><i
+                                class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand-red hover:text-white transition duration-300"><i
+                                class="fa-brands fa-zalo"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand-red hover:text-white transition duration-300"><i
+                                class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-brand-gold uppercase tracking-wider">Liên Hệ</h4>
+                    <ul class="space-y-4 text-gray-400 text-sm">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot mt-1 text-brand-red text-lg"></i>
+                            <span>123 Đường Số 1, Phường Bình Trị Đông B, Quận Bình Tân, TP.HCM</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-brand-red text-lg"></i>
+                            <a href="tel:0909123456" class="hover:text-brand-gold transition">0909.123.456</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-brand-red text-lg"></i>
+                            <span>lienhe@camdophucan.com</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-clock text-brand-red text-lg"></i>
+                            <span>8:00 - 21:00 (Tất cả các ngày)</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-brand-gold uppercase tracking-wider">Fanpage Phúc An</h4>
+                    <div class="w-full bg-white rounded-lg overflow-hidden" style="height: 250px;">
+                        <iframe 
+                            src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61578508216710&tabs=timeline&width=340&height=331&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=true&appId" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:none;overflow:hidden" 
+                            scrolling="no" 
+                            frameborder="0" 
+                            allowfullscreen="true" 
+                            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+                        </iframe>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-brand-gold uppercase tracking-wider">Bản Đồ</h4>
+                    <div
+                        class="w-full h-[250px] bg-gray-700 rounded-lg flex items-center justify-center overflow-hidden border border-gray-600 shadow-lg">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.669658423711!2d106.6648800748047!3d10.759920059497436!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f9023a3a85d%3A0x96d9b7b9b43e9e6!2sHo%20Chi%20Minh%20City!5e0!3m2!1sen!2s!4v1689234567890!5m2!1sen!2s"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-gray-500 text-sm">
+                <p class="mb-2 md:mb-0">© 2023 Cầm Đồ Phúc An. Bảo lưu mọi quyền.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="hover:text-brand-gold">Chính sách bảo mật</a>
+                    <a href="#" class="hover:text-brand-gold">Điều khoản sử dụng</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div class="fixed bottom-6 right-6 flex flex-col gap-3 z-40">
+        <a href="https://zalo.me/0909123456"
+            class="w-14 h-14 bg-blue-600 rounded-full flex items-center justify-center text-white text-2xl shadow-lg hover:scale-110 transition">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Icon_of_Zalo.svg/1200px-Icon_of_Zalo.svg.png"
+                class="w-8 h-8" alt="Zalo">
+        </a>
+        <a href="tel:0909123456"
+            class="w-14 h-14 bg-red-600 rounded-full flex items-center justify-center text-white text-2xl shadow-lg cta-pulse">
+            <i class="fa-solid fa-phone"></i>
+        </a>
+    </div>
+
+    <script>
+        // Toggle Mobile Menu
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Sticky Navbar Effect
+        window.addEventListener('scroll', function () {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-lg');
+                navbar.classList.replace('py-3', 'py-2');
+            } else {
+                navbar.classList.remove('shadow-lg');
+                navbar.classList.replace('py-2', 'py-3');
+            }
+        });
+    </script>
+</body>
+
+</html>
