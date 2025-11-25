@@ -76,8 +76,11 @@
     <header class="fixed w-full top-0 z-50 bg-white/95 backdrop-blur-sm shadow-md transition-all duration-300"
         id="navbar">
         <div class="container mx-auto px-4 py-3 flex justify-between items-center">
-            <a href="#" class="flex items-center gap-2">
-                <span class="text-2xl font-bold text-brand-red tracking-tight">PHÚC AN</span>
+            <a href="#" class="flex items-center gap-2 group">
+                <span class="text-3xl font-black text-brand-red tracking-tighter uppercase group-hover:opacity-80 transition">
+                    Phúc An
+                </span>
+                <span class="w-2 h-2 rounded-full bg-brand-gold mt-2 animate-pulse"></span>
             </a>
 
             <nav class="hidden md:flex gap-8 font-medium text-brand-dark">
@@ -160,83 +163,79 @@
         </div>
     </section>
 
-    <section id="dich-vu" class="py-20 bg-gray-50">
-        <div class="container mx-auto px-4 text-center">
-            <h2 class="text-3xl md:text-4xl font-bold text-brand-dark mb-4">Tài Sản Nhận Cầm Cố</h2>
-            <p class="text-gray-600 mb-12 max-w-2xl mx-auto">Chúng tôi nhận cầm đa dạng các loại tài sản có giá trị với
-                định giá sát thị trường nhất.</p>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div
-                    class="bg-white p-8 rounded-2xl shadow-md hover:shadow-xl transition group cursor-pointer border-b-4 border-transparent hover:border-brand-red">
-                    <div
-                        class="w-16 h-16 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-brand-red transition">
-                        <i class="fa-solid fa-motorcycle text-2xl text-brand-red group-hover:text-white transition"></i>
+    <section id="dich-vu" class="py-24 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-brand-dark mb-4 uppercase tracking-wider">Tài Sản Nhận Cầm Cố</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto">Định giá tài sản sát thị trường, thủ tục nhanh gọn, giải ngân trong ngày.</p>
+            </div>
+    
+            <!-- Bố cục Flexbox cho Desktop: 5 cột -->
+            <!-- Trên mobile sẽ tự động xếp chồng dọc (flex-col) -->
+            <div class="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-4 lg:gap-6 relative">
+    
+                <!-- ITEM 1: Xe Máy (Nhỏ) -->
+                <div class="w-full md:w-1/5 bg-white p-6 rounded-xl shadow-lg border border-gray-100 hover:border-brand-red transition duration-300 group flex flex-col items-center text-center h-auto md:h-64 justify-center">
+                    <div class="w-14 h-14 bg-red-50 rounded-full flex items-center justify-center mb-4 group-hover:bg-brand-red transition">
+                        <i class="fa-solid fa-motorcycle text-xl text-brand-red group-hover:text-white transition"></i>
                     </div>
-                    <h3 class="text-xl font-bold mb-3">Xe Máy / Moto</h3>
-                    <p class="text-gray-500 text-sm">Chấp nhận mọi dòng xe: Honda, Yamaha, Piaggio... kể cả xe không
-                        chính chủ (có giấy tờ hợp lệ).</p>
+                    <h3 class="text-lg font-bold mb-2 text-gray-800">Xe Máy / Moto</h3>
+                    <p class="text-xs text-gray-500 line-clamp-2">Chấp nhận mọi dòng xe, kể cả không chính chủ.</p>
                 </div>
-
-                <div
-                    class="bg-white p-8 rounded-2xl shadow-md hover:shadow-xl transition group cursor-pointer border-b-4 border-transparent hover:border-brand-red">
-                    <div
-                        class="w-16 h-16 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-brand-red transition">
-                        <i class="fa-solid fa-car text-2xl text-brand-red group-hover:text-white transition"></i>
+    
+                <!-- ITEM 2: Laptop (Nhỏ) -->
+                <div class="w-full md:w-1/5 bg-white p-6 rounded-xl shadow-lg border border-gray-100 hover:border-brand-red transition duration-300 group flex flex-col items-center text-center h-auto md:h-64 justify-center">
+                    <div class="w-14 h-14 bg-red-50 rounded-full flex items-center justify-center mb-4 group-hover:bg-brand-red transition">
+                        <i class="fa-solid fa-laptop text-xl text-brand-red group-hover:text-white transition"></i>
                     </div>
-                    <h3 class="text-xl font-bold mb-3">Ô tô / Xe hơi</h3>
-                    <p class="text-gray-500 text-sm">Cầm ô tô các đời, định giá cao đến 90%. Có hỗ trợ cầm xe đang trả
-                        góp ngân hàng.</p>
+                    <h3 class="text-lg font-bold mb-2 text-gray-800">Laptop / ĐT</h3>
+                    <p class="text-xs text-gray-500 line-clamp-2">Macbook, iPhone, Tablet. Niêm phong an toàn.</p>
                 </div>
-
-                <div
-                    class="bg-white p-8 rounded-2xl shadow-md hover:shadow-xl transition group cursor-pointer border-b-4 border-transparent hover:border-brand-red">
-                    <div
-                        class="w-16 h-16 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-brand-red transition">
-                        <i class="fa-solid fa-laptop text-2xl text-brand-red group-hover:text-white transition"></i>
+    
+                <!-- ITEM 3: Ô TÔ (LỚN - CENTER) -->
+                <!-- Class md:w-1/4, md:-mt-8, md:h-80, z-10, shadow-2xl tạo hiệu ứng nổi lên -->
+                <div class="w-full md:w-1/4 bg-white p-8 rounded-2xl shadow-2xl border-t-4 border-brand-red transform md:scale-110 z-10 flex flex-col items-center text-center h-auto md:min-h-[340px] justify-center relative order-first md:order-none">
+                    <div class="absolute top-0 right-0 bg-brand-red text-white text-xs font-bold px-3 py-1 rounded-bl-lg uppercase">
+                        Lãi suất tốt
                     </div>
-                    <h3 class="text-xl font-bold mb-3">Laptop / Điện thoại</h3>
-                    <p class="text-gray-500 text-sm">Macbook, iPhone, Samsung, Tablet... Niêm phong tài sản trước mặt
-                        khách hàng.</p>
-                </div>
-
-                <div
-                    class="bg-white p-8 rounded-2xl shadow-md hover:shadow-xl transition group cursor-pointer border-b-4 border-transparent hover:border-brand-red">
-                    <div
-                        class="w-16 h-16 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-brand-red transition">
-                        <i class="fa-regular fa-gem text-2xl text-brand-red group-hover:text-white transition"></i>
+                    <div class="w-20 h-20 bg-brand-red rounded-full flex items-center justify-center mb-6 shadow-lg shadow-red-200">
+                        <i class="fa-solid fa-car text-3xl text-white"></i>
                     </div>
-                    <h3 class="text-xl font-bold mb-3">Trang sức / Vàng</h3>
-                    <p class="text-gray-500 text-sm">Định giá theo giá vàng thị trường tại thời điểm giao dịch. Bảo quản
-                        két sắt an toàn.</p>
+                    <h3 class="text-2xl font-bold mb-3 text-gray-900">Ô tô / Xe hơi</h3>
+                    <p class="text-sm text-gray-500 mb-4">Định giá lên đến 90% giá trị. Hỗ trợ xe đang trả góp ngân hàng. Kho bãi rộng rãi, an toàn tuyệt đối.</p>
+                    <button class="px-6 py-2 bg-brand-gold text-white text-sm font-bold rounded-full hover:bg-yellow-600 transition shadow-md uppercase tracking-wide">
+                        Định giá ngay
+                    </button>
                 </div>
-
-                <div
-                    class="bg-white p-8 rounded-2xl shadow-md hover:shadow-xl transition group cursor-pointer border-b-4 border-transparent hover:border-brand-red">
-                    <div
-                        class="w-16 h-16 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-brand-red transition">
-                        <i
-                            class="fa-solid fa-file-contract text-2xl text-brand-red group-hover:text-white transition"></i>
+    
+                <!-- ITEM 4: Trang sức (Nhỏ) -->
+                <div class="w-full md:w-1/5 bg-white p-6 rounded-xl shadow-lg border border-gray-100 hover:border-brand-red transition duration-300 group flex flex-col items-center text-center h-auto md:h-64 justify-center">
+                    <div class="w-14 h-14 bg-red-50 rounded-full flex items-center justify-center mb-4 group-hover:bg-brand-red transition">
+                        <i class="fa-regular fa-gem text-xl text-brand-red group-hover:text-white transition"></i>
                     </div>
-                    <h3 class="text-xl font-bold mb-3">Giấy tờ có giá</h3>
-                    <p class="text-gray-500 text-sm">Sổ đỏ, sổ hồng, giấy tờ xe (Cavet) chính chủ. Thủ tục nhanh gọn.
-                    </p>
+                    <h3 class="text-lg font-bold mb-2 text-gray-800">Vàng / Trang sức</h3>
+                    <p class="text-xs text-gray-500 line-clamp-2">Định giá theo giá vàng thị trường hiện tại.</p>
                 </div>
-
-                <div
-                    class="bg-white p-8 rounded-2xl shadow-md hover:shadow-xl transition group cursor-pointer border-b-4 border-transparent hover:border-brand-red">
-                    <div
-                        class="w-16 h-16 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-brand-red transition">
-                        <i class="fa-solid fa-sim-card text-2xl text-brand-red group-hover:text-white transition"></i>
+    
+                <!-- ITEM 5: Giấy tờ (Nhỏ) -->
+                <div class="w-full md:w-1/5 bg-white p-6 rounded-xl shadow-lg border border-gray-100 hover:border-brand-red transition duration-300 group flex flex-col items-center text-center h-auto md:h-64 justify-center">
+                    <div class="w-14 h-14 bg-red-50 rounded-full flex items-center justify-center mb-4 group-hover:bg-brand-red transition">
+                        <i class="fa-solid fa-file-contract text-xl text-brand-red group-hover:text-white transition"></i>
                     </div>
-                    <h3 class="text-xl font-bold mb-3">Sim Số Đẹp</h3>
-                    <p class="text-gray-500 text-sm">Cầm sim số đẹp các mạng Viettel, Vina, Mobi. Vẫn sử dụng sim bình
-                        thường.</p>
+                    <h3 class="text-lg font-bold mb-2 text-gray-800">Giấy tờ nhà đất</h3>
+                    <p class="text-xs text-gray-500 line-clamp-2">Sổ đỏ, sổ hồng, Cavet xe chính chủ.</p>
                 </div>
+    
+            </div>
+            
+            <!-- Nút xem thêm (nếu cần) -->
+            <div class="text-center mt-12 md:mt-16">
+                <a href="#" class="inline-flex items-center gap-2 text-gray-400 hover:text-brand-red transition text-sm font-medium">
+                    Xem tất cả danh mục <i class="fa-solid fa-arrow-right"></i>
+                </a>
             </div>
         </div>
     </section>
-
     <section id="quy-trinh" class="py-20 bg-white">
         <div class="container mx-auto px-4">
             <div class="text-center mb-16">
@@ -476,11 +475,11 @@
                     <ul class="space-y-4 text-gray-400 text-sm">
                         <li class="flex items-start gap-3">
                             <i class="fa-solid fa-location-dot mt-1 text-brand-red text-lg"></i>
-                            <span>123 Đường Số 1, Phường Bình Trị Đông B, Quận Bình Tân, TP.HCM</span>
+                            <span>26 Lê Trọng Tấn - P. Tây Thạnh- Tp.Hcm</span>
                         </li>
                         <li class="flex items-center gap-3">
                             <i class="fa-solid fa-phone text-brand-red text-lg"></i>
-                            <a href="tel:0909123456" class="hover:text-brand-gold transition">0909.123.456</a>
+                            <a href="tel:0889861818" class="hover:text-brand-gold transition">0889.86.1818</a>
                         </li>
                         <li class="flex items-center gap-3">
                             <i class="fa-solid fa-envelope text-brand-red text-lg"></i>
